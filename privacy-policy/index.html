@@ -13,10 +13,11 @@
 <p>Game saves and settings are stored in the application's private user-data area on your device. The current build does not upload these files to a server. Android application data backup is disabled in the current export configuration.</p>
 <p>Locally stored data can be cleared through Android app-storage controls. The Android export configuration has the retain-data-on-uninstall option enabled, so Android may offer to retain app data during uninstall. Follow the device prompt if you want the data removed. Device and operating-system behaviour can affect retention.</p>
 <h2>Permissions</h2>
-<p>The current Android build requests only the Android VIBRATE permission, used for brief haptic feedback when interacting with supported controls. This is a normal Android permission and does not require a runtime permission prompt.</p>
-<p>The current build does not request INTERNET, network-state, location, contacts, camera, microphone, photos, videos, call history, SMS or notification permissions. Core gameplay does not require network access.</p>
+<p>The Android export declares INTERNET and ACCESS_NETWORK_STATE to support planned optional rewarded advertising, Google Play Games services and cloud saves. VIBRATE is also enabled for brief haptic feedback. These are normal Android permissions and do not display runtime permission prompts.</p>
+<p>Declaring network permissions does not by itself mean that information is transmitted. The current project baseline does not yet contain the AdMob, Google Play Games or cloud-save integrations. Those services must be integrated separately, and this policy will be updated with their actual data practices before release.</p>
+<p>The game does not require location, contacts, camera, microphone, photos, videos, call history or SMS permissions. Notifications are not currently required.</p>
 <h2>Advertising, analytics and third-party services</h2>
-<p>The current build does not include advertising SDKs, analytics SDKs, social sign-in, cloud saves or third-party account services. It does not use advertising identifiers or transmit personal information to advertising or analytics providers.</p>
+<p>The current project baseline does not yet include advertising, analytics, Google Play Games or cloud-save SDK integrations. It does not currently transmit gameplay or personal information to those services. The policy and store disclosures must be updated before those services are enabled in a public release.</p>
 <h2>Children's privacy</h2>
 <p>RouteBoss is not designed or marketed as a game for children. The current build does not provide account registration, chat or public user-generated profiles, and does not collect personal information from players through online services.</p>
 <h2>Your choices</h2>
