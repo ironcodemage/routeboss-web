@@ -4,8 +4,13 @@
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:30px;padding-top:52px}.hero-copy{max-width:720px}.feature-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.site-header{align-items:flex-start;padding-block:17px;flex-direction:column}.site-header nav{gap:16px}.hero{padding-block:42px}.hero h1{font-size:58px}.lead{font-size:16px}.ticker-inner{justify-content:center;flex-wrap:wrap;padding-block:14px;font-size:12px}.stats-grid,.feature-grid{grid-template-columns:1fr}.section{padding-block:60px}.footer-inner{align-items:flex-start;flex-direction:column}.hero-actions .button{width:100%}}
 
 .legal{max-width:850px;padding-block:70px 90px}.legal h1{font:700 clamp(48px,7vw,76px)/1 "Barlow Condensed",Impact,sans-serif;color:var(--gold);text-transform:uppercase;margin:0 0 12px}.legal h2{font:700 27px "Barlow Condensed",sans-serif;color:var(--gold);margin:34px 0 8px}.legal p,.legal li{color:#c5d1c9}.legal a:not(.brand){color:var(--gold);text-decoration:underline;text-underline-offset:3px}.legal .muted{color:var(--muted);font-size:13px}.notice,.support-card{padding:18px;border:1px solid var(--line);border-radius:10px;background:#09170f;margin-top:28px}.support-card h2{margin-top:0}ul{padding-left:22px}li{margin:8px 0}
-/* Official CodeMage JA brand mark */
-.cmja-logo{display:block;width:122px;height:auto;object-fit:contain;margin-left:8px}
+/* Header brand lockup: only the RouteBoss wordmark is a link. */
+.brand-lockup{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-by{color:var(--muted);font-family:"Barlow Condensed",sans-serif;font-size:13px;font-weight:700;letter-spacing:1.5px}
+.cmja-logo{display:block;width:92px;height:auto;max-height:48px;object-fit:contain}
 .footer-brand{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
-.cmja-footer-logo{display:block;width:112px;height:auto;object-fit:contain;margin-top:8px}
-@media(max-width:600px){.cmja-logo{width:105px;margin-left:0}.brand{flex-wrap:wrap}.cmja-footer-logo{width:100px}}
+@media(max-width:600px){
+  .brand-lockup{gap:9px}
+  .cmja-logo{width:76px;max-height:40px}
+  .brand-by{font-size:11px}
+}
