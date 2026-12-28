@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 116" role="img" aria-labelledby="title desc">
+  <title id="title">CodeMageJA</title>
+  <desc id="desc">CodeMageJA white geometric wordmark.</desc>
+  <g fill="#f4f5f4">
+    <text x="10" y="82" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="3.5">CODEMAGEJA</text>
+    <rect x="354" y="5" width="250" height="8" rx="4" />
+    <rect x="12" y="101" width="220" height="8" rx="4" />
+  </g>
+</svg>
